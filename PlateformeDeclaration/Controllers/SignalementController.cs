@@ -18,7 +18,7 @@ public class SignalementController : ControllerBase
     public async Task<IActionResult> Post([FromForm] Signalement signalement, IFormFile? justificatif)
     {
         //mouna
-        if (justificatif == null)
+        if (justificatif != null)
         {
             var fileName = Guid.NewGuid() + Path.GetExtension(justificatif.FileName);
             var path = Path.Combine("Uploads", fileName);
