@@ -1,0 +1,6 @@
+@PlateformeDeclaration_HostAddress = http://localhost:5064
+
+GET {{PlateformeDeclaration_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
